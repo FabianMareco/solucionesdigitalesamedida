@@ -1,0 +1,15 @@
+{
+  "name": "Soluciones Digitales a Medida",
+  "short_name": "SDaM",
+  "description": "Herramientas web a medida para negocios y agencias.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#fdffff",
+  "theme_color": "#b10f2e",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

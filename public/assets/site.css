@@ -102,7 +102,7 @@
   .bub { max-width: 88%; padding: 10px 14px; border-radius: 16px 16px 16px 4px; background: var(--bg); font-size: 14px; line-height: 1.35; box-shadow: 0 6px 18px -12px rgba(0,0,0,.4); }
   .bub small { display: block; margin-top: 4px; font-size: 11px; color: var(--muted); text-align: right; }
   .bub--me { align-self: flex-end; border-radius: 16px 16px 4px 16px; background: var(--accent); color: var(--accent-ink); }
-  .bub--me small { color: inherit; opacity: .75; }
+  .bub--me small { color: inherit; opacity: .85; }   /* .75 daba 4,44:1 sobre el carmesí; .85 pasa WCAG AA (4,5:1) */
   /* 2: the map of the problem */
   .chip { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border-radius: 12px; background: var(--bg); font-size: 13.5px; }
   .chip::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: color-mix(in srgb, var(--ink) 30%, transparent); flex: none; }

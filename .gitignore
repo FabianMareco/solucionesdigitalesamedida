@@ -42,3 +42,6 @@ marketing/presentacion/musica-*/final/returns/
 marketing/presentacion/musica-*/final/logs/
 marketing/presentacion/musica-*/final/*.wav
 marketing/presentacion/sonido/banda-*.wav
+.env
+.env.*
+!.env.example

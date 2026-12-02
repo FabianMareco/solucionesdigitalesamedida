@@ -1,0 +1,255 @@
+{
+  "status": "TECHNICAL_PASS_AUDITION_PENDING",
+  "title": "Taller en marcha",
+  "version": "1.0.r1",
+  "draft": false,
+  "runtime_seconds": 16.46,
+  "stage_seconds": {
+    "prepare": 0.19,
+    "midi": 0.01,
+    "parts": 0.146,
+    "mix": 6.944,
+    "master": 6.136,
+    "mix_checks": 0.003,
+    "master_check": 0.003,
+    "outputs": 2.965,
+    "sections_and_checks": 0.061
+  },
+  "process_seconds": {
+    "loudness measurement": 6.306,
+    "mix": 5.326,
+    "mp3": 1.066,
+    "master_chain": 0.415,
+    "delivery limiter": 0.365,
+    "flac": 0.365,
+    "decode_mp3": 0.232
+  },
+  "jobs": 4,
+  "project_sha256": "891437069ecfd9e860edb875244590e11e302e744ae194326ae2fec1df9d8750",
+  "renderer_sha256": "aa2c6db2aba7b7ae09064ec01cc032379167e1e85c5d2c6b7fa0fe129de6519b",
+  "validation": {
+    "tracks": 5,
+    "notes": 691,
+    "bars": 18,
+    "seconds": 52.0,
+    "sections": 4,
+    "warnings": []
+  },
+  "checks": {
+    "finite": true,
+    "no_clipping": true,
+    "true_peak_ceiling": true,
+    "duration_exact": true,
+    "stereo_48k_24bit": true,
+    "tail_quiet": true,
+    "midi_note_count": true,
+    "midi_no_stuck_notes": true,
+    "dependency_hashes_verified": true,
+    "mp3_loudness_matches_master": true,
+    "buses_and_returns_add_up_to_premix": true
+  },
+  "chain": "bus",
+  "premaster": {
+    "frames": 2496001,
+    "sample_rate": 48000,
+    "channels": 2,
+    "bits": 32,
+    "format": 3,
+    "seconds": 52.00002083333333,
+    "integrated_lufs": -14.77,
+    "true_peak_dbtp": 1.92,
+    "lra_lu": 11.1,
+    "sample_peak_dbfs": 1.9232041095735428,
+    "clipped_samples": 99,
+    "rms": 0.12252905113575317,
+    "sha256": "e108f4cbdd705ba14702c92733f16951eea2495604a3ebcca42668cd8f7dc4c1",
+    "meter": "FFmpeg loudnorm input analysis; BS.1770/EBU R128"
+  },
+  "master": {
+    "frames": 2496001,
+    "sample_rate": 48000,
+    "channels": 2,
+    "bits": 24,
+    "format": 1,
+    "seconds": 52.00002083333333,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.09,
+    "lra_lu": 10.0,
+    "sample_peak_dbfs": -1.1225227162873477,
+    "clipped_samples": 0,
+    "rms": 0.1066265623606614,
+    "sha256": "f6073724ee3b3a2adc2a1793cda729f50a39adffafea768449bb8d350eb674d9",
+    "meter": "FFmpeg loudnorm input analysis; BS.1770/EBU R128"
+  },
+  "sections": [
+    {
+      "id": "apertura",
+      "start_bar": 0,
+      "bars": 4,
+      "intent": "Tranquila, una burbuja por compás",
+      "start_seconds": 0.0,
+      "end_seconds": 10.667,
+      "rms_dbfs": -25.98,
+      "side_mid_db": -10.346,
+      "active_tracks": [
+        "bass",
+        "keys",
+        "fx"
+      ]
+    },
+    {
+      "id": "web",
+      "start_bar": 4,
+      "bars": 8,
+      "intent": "Aparece la web: entra el groove y el gancho",
+      "start_seconds": 10.667,
+      "end_seconds": 32.0,
+      "rms_dbfs": -18.226,
+      "side_mid_db": -24.029,
+      "active_tracks": [
+        "lead",
+        "bass",
+        "drums",
+        "keys",
+        "fx"
+      ]
+    },
+    {
+      "id": "recorrido",
+      "start_bar": 12,
+      "bars": 4,
+      "intent": "El gancho sube",
+      "start_seconds": 32.0,
+      "end_seconds": 42.667,
+      "rms_dbfs": -17.839,
+      "side_mid_db": -23.468,
+      "active_tracks": [
+        "lead",
+        "bass",
+        "drums",
+        "keys"
+      ]
+    },
+    {
+      "id": "cierre",
+      "start_bar": 16,
+      "bars": 2,
+      "intent": "Cadencia y acorde final",
+      "start_seconds": 42.667,
+      "end_seconds": 48.0,
+      "rms_dbfs": -18.951,
+      "side_mid_db": -23.448,
+      "active_tracks": [
+        "lead",
+        "bass",
+        "drums",
+        "keys"
+      ]
+    }
+  ],
+  "mastering": {
+    "chain": "bus",
+    "rules": 2,
+    "mix_gain_db": -3.23,
+    "master_chain": "volume=-3.230000dB,acompressor=threshold=0.158489:ratio=2:attack=30:release=200:knee=4:makeup=1,highshelf=f=10000:g=2.5:t=q:w=0.7,equalizer=f=3200:t=q:w=1.2:g=0.8",
+    "mixed": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -3.8,
+      "lra_lu": 10.0
+    },
+    "target_lufs": -16,
+    "true_peak_ceiling_dbtp": -1.0,
+    "limiter_dbtp": -1.1,
+    "limiter": {
+      "release_ms": 60.0,
+      "lookahead_ms": 3.0,
+      "lowest_steady_hz": 27.5,
+      "share_of_time_pct": 0.62,
+      "deepest_db": -0.29
+    },
+    "delivery_chain": "volume=3.000000dB, true-peak limiter to -1.1 dBTP (look-ahead 3 ms, release 60 ms; NumPy)",
+    "passes": [
+      {
+        "gain_db": 3.0,
+        "limit_dbtp": -1.1,
+        "taken_db": 0.001,
+        "lufs": -16.0,
+        "true_peak_dbtp": -1.09
+      }
+    ],
+    "limiting_db": {
+      "apertura": -0.0,
+      "web": 0.0,
+      "recorrido": 0.0,
+      "cierre": 0.0
+    }
+  },
+  "buses": {
+    "assignment": {
+      "lead": "lead",
+      "bass": "bass",
+      "drums": "drums",
+      "keys": "rhythm",
+      "fx": "fx"
+    },
+    "spaces": {
+      "lead": "plate",
+      "drums": "room",
+      "keys": "room",
+      "fx": "hall"
+    },
+    "returns": [
+      "room_return.wav",
+      "plate_return.wav",
+      "hall_return.wav"
+    ],
+    "rules": {
+      "rules": 2,
+      "lead_threshold_dbfs": -13.5,
+      "reverb": null
+    },
+    "level_change_db": {
+      "drums": -0.31,
+      "bass": -0.06,
+      "rhythm": -0.39,
+      "lead": -0.64,
+      "fx": 0.0
+    },
+    "sum_minus_premix_peak_dbfs": -143.8,
+    "sum_error_share_of_allowance": 0.0224,
+    "adds_up_to_premix": true
+  },
+  "mp3": {
+    "mp3_lufs": -16.0,
+    "mp3_true_peak_dbtp": -0.76,
+    "matches": true,
+    "over_full_scale": false
+  },
+  "cache_hits": 5,
+  "stems_reused": 5,
+  "stem_count": 5,
+  "direct_audio_listening_performed": false,
+  "perceptual_quality": "Not certified by numeric checks; user audition pending",
+  "dependencies": {
+    "fluidsynth": {
+      "sha256": "7a1c066c88e882fa885f2e6eda0eec033ef26d261a2a96a18b269fa974fd3e91",
+      "version": "FluidSynth runtime version 2.3.4",
+      "license": "System package; see its distribution",
+      "source": "User system installation; hash is integrity, not provenance"
+    },
+    "ffmpeg": {
+      "sha256": "ed16af623947494a72e284b6eb8ff225f2da22b38b5d5069c2fd4b4ba3384e41",
+      "version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+      "license": "System package; see its distribution",
+      "source": "User system installation; hash is integrity, not provenance"
+    },
+    "soundfonts": {
+      "default": {
+        "sha256": "5ea2375e8bd7d8e71def1036978c1621e85b66934169b6a2744b27b9b3c2d99c",
+        "version": "MuseScore repository commit 32f0a26e5b70d784a891a3637f32124431abed6f",
+        "license": "MIT; retain named sample-author notices",
+        "source": "https://raw.githubusercontent.com/musescore/MuseScore/32f0a26e5b70d784a891a3637f32124431abed6f/share/sound/MS%20Basic.sf3"
+      }
+    }
+  }
+}

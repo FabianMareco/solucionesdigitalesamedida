@@ -77,7 +77,7 @@ Todas las pruebas de ataque se hicieron contra un servidor local (`next start` c
 | 37 | Enlaces rotos | ✅/⚠️ | Internos: 9 revisados, 0 rotos. Externos (WhatsApp, Instagram, LinkedIn, TikTok, MUEVETE): no los pude verificar desde acá (la red los bloquea); revisalos a mano una vez. | — | — |
 | 38 | Un CTA principal claro | ✅ | «Hablemos» en el hero, la barra móvil y el cierre. | — | — |
 | 39 | Imágenes | 🔧 | `despensa.png` de 340 KB; fotos de 1200–1800 px servidas también en el celular. | `despensa.webp` (58 KB); versiones de 800 px con `srcset` (26–76 KB). | `public/img/`, `public/index.html` |
-| 40 | Lighthouse móvil | 🔧/⚠️ | Producción, antes: **86** en rendimiento (LCP 4,1 s). En local, antes: 77 (LCP 5,4 s). | El párrafo del hero se ve desde el primer pintado; imágenes responsivas. Local ahora: **86** de mediana (LCP 3,7 s); Servicios 96; Privacidad 100. Para pasar de 90 en el Inicio falta unir y minificar el CSS (propuesta abajo). | `public/assets/motion/*`, `public/index.html` |
+| 40 | Lighthouse móvil | 🔧 | Producción, antes: **86** en rendimiento (LCP 4,1 s). En local, antes: 77 (LCP 5,4 s). | El párrafo del hero se ve desde el primer pintado; imágenes responsivas; las 7 hojas de estilo unidas y minificadas en `bundle.min.css` (286 → 173 KB, una sola petición) y fuentes precargadas. El sitio queda idéntico al píxel (comparación de capturas completas en 1440 y 390 px). Local ahora: **92** de mediana (LCP 3,3 s, FCP 1,4 s); accesibilidad, buenas prácticas y SEO en 100. | `scripts/build-css.mjs`, `public/assets/bundle.min.css`, `public/*.html` |
 | 41 | Texto alt | ✅ | Las 8 imágenes tienen alt descriptivo. | — | — |
 | 42 | Contraste WCAG AA | 🔧 | La horita de las burbujas carmesí: 4,44:1. | Opacidad 0,85 → pasa 4,5:1. Accesibilidad de Lighthouse: 100 en las tres páginas. | `public/assets/site.css` |
 | 43 | Móvil 360 / 390 / 768 | ✅ | Sin scroll horizontal en las 5 páginas y los 3 anchos. | — | — |
@@ -127,9 +127,9 @@ Todas las pruebas de ataque se hicieron contra un servidor local (`next start` c
 9. **Peso del historial de Git.** Un commit de la rama tiene el caché de música (460 MB). No es un riesgo de seguridad, pero conviene que no llegue a `main`. Al publicar, usá **«Squash and merge»**. La alternativa es reescribir ese commit; no lo hice porque el prompt pide no reescribir el historial sin tu OK.
 10. **Dominio propio (recomendado para verse profesional).** Comprá, por ejemplo, `solucionesdigitalesamedida.com.ar` y conectalo en Vercel → Domains. Después avisame y actualizo canonical, OG y sitemap.
 
-## Propuesta para pasar 90 en rendimiento móvil
+## Cómo mantener el CSS
 
-El Inicio carga 8 hojas de estilo sin minificar (~330 KB) antes de pintar, y Lighthouse estima 4,5 s de bloqueo en 3G. La solución es un paso de build (`npm run css`, con lightningcss) que las una y las minifique en un solo archivo. Requiere ajustar las rutas internas del CSS y probar todo el sitio, así que no lo hice sin consultarte.
+Las hojas de estilo originales siguen en `public/assets/` y son la fuente. Si editás alguna, corré `npm run css`: eso regenera `public/assets/bundle.min.css`, que es lo que cargan las páginas.
 
 ## Cómo mantener las cabeceras
 
